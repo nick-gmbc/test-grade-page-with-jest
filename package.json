@@ -1,0 +1,25 @@
+{
+  "name": "test-grade-page-with-jest",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000t\u0000e\u0000s\u0000t\u0000-\u0000g\u0000r\u0000a\u0000d\u0000e\u0000-\u0000p\u0000a\u0000g\u0000e\u0000-\u0000w\u0000i\u0000t\u0000h\u0000-\u0000j\u0000e\u0000s\u0000t\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nick-gmbc/test-grade-page-with-jest.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nick-gmbc/test-grade-page-with-jest/issues"
+  },
+  "homepage": "https://github.com/nick-gmbc/test-grade-page-with-jest#readme",
+  "devDependencies": {
+    "jest": "^30.0.5"
+  },
+  "dependencies": {
+    "jest-environment-jsdom": "^30.0.5"
+  }
+}
